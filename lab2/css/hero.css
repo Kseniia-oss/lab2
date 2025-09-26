@@ -1,0 +1,15 @@
+.hero{padding:72px 0}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px}
+
+
+.hero-left h1{font-family:"Playfair Display", serif;font-weight:700;font-size:64px;line-height:80px;margin:0 0 12px}
+.lead{font-family:Inter;font-weight:600;font-size:22px;color:var(--text);margin:0 0 12px}
+
+
+.search-form{margin-top:20px;margin-bottom:16px;max-width:480px}
+.search-form .row{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;background:#fff;padding:8px;border-radius:12px}
+.field select,.field input{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ed;background:transparent;font-size:0.95rem}
+
+
+.hero-right img{width:100%;max-width:560px;display:block;transform:scale(.98);opacity:0;animation:heroImageIn .9s ease .3s forwards}
+@keyframes heroImageIn{from{transform:scale(.98);opacity:0}to{transform:scale(1);opacity:1}}

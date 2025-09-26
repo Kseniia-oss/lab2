@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lab2</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main"></a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Explore and Travel">
+         <img src="images/image.png" alt="Explore and Travel logo" width="41" height="41">
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="hamburger" aria-label="Toggle navigation">
+        <span class="hamburger-icon">☰</span>
+      </label>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <div class="text">
+          <a href="#" class="home-link">Home</a>
+          <a href="#">Destinations</a>
+          <a href="#">About</a>
+          <a href="#">Partner</a>
+        </div>
+      </nav>
+
+      <div class="auth">
+        <button class="btn btn--ghost">Login</button>
+        <button class="btn btn--primary">Register</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="main">
+    <main id="main">
+
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-left fade-in">
+            <h1>Explore and<br/>Travel</h1>
+            <p class="lead">Holiday finder</p>
+            <p class="lead">___</p>
+
+            <form class="search-form" role="search" aria-label="Holiday finder">
+              <div class="row">
+                <div class="field">
+                  <label class="sr-only" for="location">Location</label>
+                  <select id="location" name="location">
+                    <option value="">Location</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label class="sr-only" for="activity">Activity</label>
+                  <select id="activity" name="activity">
+                    <option value="">Activity</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label class="sr-only" for="grade">Grade</label>
+                  <select id="grade" name="grade">
+                    <option value="">Grade</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label class="sr-only" for="date">Date</label>
+                  <select id="date" name="date">
+                    <option value="">Date</option>
+                  </select>
+                </div>
+
+              </div>
+            </form>
+
+            <button class="btn--lg pulse" type="button">Explore</button>
+          </div>
+
+          <div class="hero-right" aria-hidden="true">
+            <img src="images/image copy.png" alt="hero image">
+          </div>
+        </div>
+      </section>
+
+      <section class="feature slide-up">
+        <div class="container feature-grid">
+          <div class="feature-image">
+            <img src="images/image copy 2.png" alt="feature image">
+          </div>
+
+          <div class="feature-content fade-in">
+            <h2>A new way to explore the <br>world</h2>
+            <p class="muted">
+              For decades travellers have reached for Lonely Planet <br>books when looking to plan and execute their perfect <br>
+              trip, but now, they can also let Lonely Planet Experiences <br>lead the way
+            </p>
+            <button class="button2 pulse" type="button">Learn more</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured-destinations">
+        <div class="container heading-row fade-in">
+          <h3 class="view">Featured destinations</h3>
+          <a class="view-all" href="#">View all &gt;</a>
+        </div>
+
+        <div class="container cards-grid">
+          <article class="card">
+            <img src="images/image_1.png" alt="destination 1">
+          </article>
+
+          <article class="card">
+            <img src="images/image_2.png" alt="destination 2">
+          </article>
+
+          <article class="card">
+            <img src="images/image_3.png" alt="destination 3">
+          </article>
+
+          <article class="card">
+            <img src="images/image_4.png" alt="destination 4">
+          </article>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-left">
+        <img src="images/image.png" alt="logo" width="41" height="41">
+      </div>
+
+      <div class="footer-right">
+        <p class="muted">©2020 Thousand Sunny. All rights reserved</p>
+      </div>
+    </div>
+
+    <div class="footer-line"></div>
+
+    <div class="footer-bottom social">
+      <img src="images/media.png" alt="social" width="190" height="30">
+    </div>
+  </footer>
+
+</body>
+</html>
